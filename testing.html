@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Navbar with Close</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* Your existing styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #fff;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #b57b43;
+}
+
+.logo img {
+    width: 80px;
+    height: 50px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #b57b43;
+}
+
+.quote-btn {
+    background-color: #b57b43;
+    color: white;
+    padding: 14px 26px;
+    text-decoration: none;
+    border-radius: 2px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.quote-btn i {
+    margin-left: 8px;
+}
+
+.quote-btn:hover {
+    background-color: #a56a38;
+}
+
+/* Hamburger menu */
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Close button inside menu */
+.close-btn {
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 30px;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 200px;
+        background-color: #fff;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        transition: right 0.3s ease;
+        box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .hamburger {
+        display: block;
+        color: #222;
+    }
+
+    .quote-btn {
+        display: none;
+    }
+
+    .close-btn {
+        display: block;
+        color: #222;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"><img src="img/logo.jpg" alt="Logo"></div>
+
+    <ul class="nav-links">
+        <span class="close-btn"><i class="fa fa-times"></i></span>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="gallary.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+        <li><a href="contact-us.html" class="quote-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a></li>
+    </ul>
+
+    <div class="hamburger"><i class="fa fa-bars"></i></div>
+</nav>
+
+<script>
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+const closeBtn = document.querySelector('.close-btn');
+
+hamburger.addEventListener('click', () => {
+    navLinks.classList.add('active');
+});
+
+closeBtn.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+});
+</script>
+
+</body>
+</html>
