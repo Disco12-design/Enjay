@@ -5,6 +5,7 @@ body {
     font-family: 'Open Sans', sans-serif;
 }
 
+/* Existing styles */
 .top-bar {
     background-color: #f8f8f8;
     display: flex;
@@ -13,6 +14,7 @@ body {
     padding: 8px 60px;
     font-size: 14px;
     color: #555;
+    flex-wrap: wrap; /* allow wrapping on small screens */
 }
 
 .top-bar i {
@@ -39,6 +41,50 @@ body {
 
 .top-bar .social-icons a:hover {
     color: #000;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .top-bar .left-info,
+    .top-bar .right-info {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 5px;
+    }
+
+    .top-bar .left-info span,
+    .top-bar .right-info span {
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+    .top-bar .social-icons {
+        margin-top: 5px;
+        display: flex;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-bar {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .top-bar i {
+        margin-right: 4px;
+    }
+
+    .top-bar .social-icons a {
+        margin-left: 5px;
+    }
 }
 
 
