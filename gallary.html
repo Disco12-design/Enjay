@@ -9,7 +9,8 @@
 </head>
 <body>
 
-  <!-- Top Bar -->
+
+   <!-- Top Bar -->
   <div class="top-bar">
     <div class="left-info">
       <span><i class="fa-solid fa-location-dot"></i> Nelspruit, Mpumalanga</span>
@@ -26,100 +27,50 @@
   </div>
 
   <!-- Navbar -->
-  <nav class="navbar">
-    <div class="logo"><img src="img/logo.jpg" alt=""></div>
+ <nav class="navbar">
+    <div class="logo"><img src="img/logo.jpg" alt="Logo"></div>
+
     <ul class="nav-links">
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="gallary.html">GALLERY</a></li>
-      <li><a href="contact-us.html">CONTACT US</a></li>
+        <span class="close-btn"><i class="fa fa-times"></i></span>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="gallary.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+        <li><a href="contact-us.html" class="quote-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a></li>
     </ul>
-    <a href="contact-us.html" class="quote-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a>
-  </nav>
+
+    <div class="hamburger"><i class="fa fa-bars"></i></div>
+</nav>
 
   <!-- Gallery Section -->
   <div class="gallery-container">
     <h2 class="section-title">GALLERY</h2>
-
     <div class="gallery-grid">
-      <!-- Image items -->
+      <div class="gallery-item"><img src="img/pic.jpg" alt="Live DJ performance"><div class="gallery-overlay"><div class="gallery-title">Live DJ performance</div></div></div>
+      <div class="gallery-item"><img src="img/IMG-20251010-WA0018.jpg" alt="Music crowd enjoying the beats"><div class="gallery-overlay"><div class="gallery-title">Music crowd enjoying the beats</div></div></div>
       <div class="gallery-item">
-        <img src="img/pic.jpg" alt="Live DJ performance">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Live DJ performance</div>
-        </div>
+        <video src="img/VID-20251010-WA0003.mp4" muted loop playsinline></video>
+        <i class="fas fa-play play-button"></i>
+        <div class="gallery-overlay"><div class="gallery-title">Night Vibes</div></div>
       </div>
-
       <div class="gallery-item">
-        <img src="img/IMG-20251010-WA0018.jpg" alt="Music crowd enjoying the beats">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Music crowd enjoying the beats</div>
-        </div>
+        <video src="img/VID-20251010-WA0005.mp4" muted loop playsinline></video>
+        <i class="fas fa-play play-button"></i>
+        <div class="gallery-overlay"><div class="gallery-title">Festival Set Highlights</div></div>
       </div>
-
-      <!-- Video item -->
+      <div class="gallery-item"><img src="img/pic4.jpg" alt="Energetic outdoor set"><div class="gallery-overlay"><div class="gallery-title">Energetic outdoor set</div></div></div>
+      <div class="gallery-item"><img src="img/pic5.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Live Performance Clip</div></div></div>
+      <div class="gallery-item"><img src="img/pic7.jpg" alt="Night party performance"><div class="gallery-overlay"><div class="gallery-title">Outdoor Party Energy</div></div></div>
       <div class="gallery-item">
-        <video src="img/VID-20251010-WA0003.mp4" autoplay muted loop playsinline></video>
-        <div class="gallery-overlay">
-          <div class="gallery-title">Festival Set Highlights</div>
-        </div>
+        <video src="img/VID-20251010-WA0004.mp4" muted loop playsinline></video>
+        <i class="fas fa-play play-button"></i>
+        <div class="gallery-overlay"><div class="gallery-title">Festival Energy</div></div>
       </div>
-
-
-        <div class="gallery-item">
-        <video src="img/VID-20251010-WA0005.mp4" autoplay muted loop playsinline></video>
-        <div class="gallery-overlay">
-          <div class="gallery-title">Festival Set Highlights</div>
-        </div>
-      </div>
-
-      <div class="gallery-item">
-        <img src="img/pic4.jpg" alt="Energetic outdoor set">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Energetic outdoor set</div>
-        </div>
-      </div>
-
-      
-
-      <div class="gallery-item">
-         <img src="img/pic5.jpg" alt="Music festival scene">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Live Performance Clip</div>
-        </div>
-      </div>
-
-      <div class="gallery-item">
-        <img src="img/pic7.jpg" alt="Night party performance">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Night party performance</div>
-        </div>
-      </div>
-
-      <div class="gallery-item">
-        <video src="img/VID-20251010-WA0004.mp4" autoplay muted loop playsinline></video>
-        <div class="gallery-overlay">
-          <div class="gallery-title">Festival Set Highlights</div>
-        </div>
-      </div>
-
-      <div class="gallery-item">
-        <video src="img/WhatsApp Video 2025-10-12 at 12.28.13_65dbb20f.mp4"  autoplay muted loop playsinline></video>
-        <div class="gallery-overlay">
-          <div class="gallery-title">Live Performance Clip</div>
-        </div>
-      </div>
-
-      <div class="gallery-item">
-        <img src="img/pic6.jpg" alt="Music festival scene">
-        <div class="gallery-overlay">
-          <div class="gallery-title">Music festival scene</div>
-        </div>
-      </div>
+      <div class="gallery-item"><img src="img/pic6.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Music festival scene</div></div></div>
     </div>
   </div>
 
-  <!-- Scroll Animation Script -->
   <script>
+    // Scroll animation
     const items = document.querySelectorAll('.gallery-item');
     const observer = new IntersectionObserver((entries, observer) => {
       entries.forEach(entry => {
@@ -129,9 +80,42 @@
         }
       });
     }, { threshold: 0.2 });
-
     items.forEach(item => observer.observe(item));
+
+    // Video click toggle: play/pause & mute/unmute (only one unmuted)
+    const videos = document.querySelectorAll('.gallery-item video');
+    videos.forEach(video => {
+      video.addEventListener('click', () => {
+        const isMuted = video.muted;
+        // mute and pause all other videos
+        videos.forEach(v => {
+          if (v !== video) {
+            v.muted = true;
+            v.pause();
+            v.closest('.gallery-item').classList.remove('playing');
+          }
+        });
+        // toggle clicked video
+        video.muted = !isMuted;
+        if (video.paused) video.play();
+        video.closest('.gallery-item').classList.toggle('playing', !video.muted);
+      });
+    });
+
+
+       const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+const closeBtn = document.querySelector('.close-btn');
+
+hamburger.addEventListener('click', () => {
+    navLinks.classList.add('active');
+});
+
+closeBtn.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+});
   </script>
+
 
 </body>
 </html>
