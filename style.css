@@ -150,7 +150,6 @@ body {
 /* Close button */
 .close-btn {
   display: none;
-  position: fixed;
   top: 25px;
   right: 30px;
   font-size: 28px;
@@ -189,6 +188,9 @@ body {
     display: block;
   }
 
+  .quote-btn {
+    display: none; /* hides desktop button */
+  }
 
   .nav-links li a {
     font-size: 18px;
@@ -202,7 +204,8 @@ body {
 
 
 /*slides */
- .about-container-fluid {
+ 
+.about-container-fluid {
   position: relative;
   width: 100%;
   height: 110vh;
@@ -337,62 +340,29 @@ body {
   font-weight: 600;
   transition: background 0.3s;
 }
-
 .btn:hover {
   background-color: #a06a36;
 }
 
-/* Responsive Styles */
-@media (max-width: 768px) {
-  .carousel-title {
-    font-size: 2.5rem;
-  }
-
-  .carousel-text {
-    font-size: 1rem;
-  }
-
-  .carousel-overlay {
-    padding-top: 10vh;
-  }
+.quote-btn {
+  background-color: #b57b43;
+  color: white;
+  padding: 14px 26px;
+  text-decoration: none;
+  border-radius: 2px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.3s;
 }
-@media (max-width: 480px) {
-  .carousel-overlay {
-    padding-top: 4vh;
-    align-items: center; /* centers text vertically */
-  }
-
-  .carousel-content {
-    padding: 0 10px;
-  }
-
-  .carousel-title {
-    font-size: 1.8rem;
-  }
-
-  .carousel-subtitle {
-    font-size: 0.9rem;
-    padding: 4px 10px;
-  }
-
-  .carousel-buttons {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .btn {
-    width: 160px;
-    padding: 12px 0;
-    font-size: 0.9rem;
-  }
-
-  .carousel-image {
-    object-position: center top; /* shows more of the face */
-  }
+.quote-btn:hover {
+  background-color: #a06a36;
 }
 
 
 
+       
         /* feature*/
  .feature-container {
       background-color: #fff;
