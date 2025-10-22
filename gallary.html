@@ -45,28 +45,40 @@
   <div class="gallery-container">
     <h2 class="section-title">GALLERY</h2>
     <div class="gallery-grid">
-      <div class="gallery-item"><img src="img/pic.jpg" alt="Live DJ performance"><div class="gallery-overlay"><div class="gallery-title">Live DJ performance</div></div></div>
-      <div class="gallery-item"><img src="img/IMG-20251010-WA0018.jpg" alt="Music crowd enjoying the beats"><div class="gallery-overlay"><div class="gallery-title">Music crowd enjoying the beats</div></div></div>
+      <div class="gallery-item"><img src="img/change1.JPG" alt="Live DJ performance"><div class="gallery-overlay"><div class="gallery-title">Live DJ performance</div></div></div>
+      <div class="gallery-item"><img src="img/IMG-20251010-WA0018.jpg" alt="Music crowd enjoying the beats"><div class="gallery-overlay"><div class="gallery-title">Music crowd enjoying the beats
+      </div>
+    </div>
+  </div>
 
       <div class="gallery-item">
         <video src="img/video1.mp4" muted loop playsinline></video>
         <i class="fas fa-play play-button"></i>
-        <div class="gallery-overlay"><div class="gallery-title">Night Vibes</div></div>
+        <div class="gallery-overlay"><div class="gallery-title">Night Vibes
+        </div>
+      </div>
       </div>
       <div class="gallery-item">
         <video src="img/VID-20251010-WA0005.mp4" muted loop playsinline></video>
         <i class="fas fa-play play-button"></i>
-        <div class="gallery-overlay"><div class="gallery-title">Festival Set Highlights</div></div>
+        <div class="gallery-overlay"><div class="gallery-title">Festival Set Highlights
+        </div>
       </div>
-      <div class="gallery-item"><img src="img/pic4.jpg" alt="Energetic outdoor set"><div class="gallery-overlay"><div class="gallery-title">Energetic outdoor set</div></div></div>
-      <div class="gallery-item"><img src="img/pic5.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Live Performance Clip</div></div></div>
-      <div class="gallery-item"><img src="img/pic7.jpg" alt="Night party performance"><div class="gallery-overlay"><div class="gallery-title">Outdoor Party Energy</div></div></div>
+      </div>
+      <div class="gallery-item"><img src="img/change2.jpg" alt="Energetic outdoor set"><div class="gallery-overlay"><div class="gallery-title">Energetic outdoor set</div></div></div>
+      <div class="gallery-item"><img src="img/change3.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Live Performance Clip</div></div></div>
+      <div class="gallery-item"><img src="img/change4.JPG" alt="Night party performance"><div class="gallery-overlay"><div class="gallery-title">Outdoor Party Energy
+      </div>
+    </div>
+  </div>
       <div class="gallery-item">
         <video src="img/VID-20251010-WA0004.mp4" muted loop playsinline></video>
         <i class="fas fa-play play-button"></i>
         <div class="gallery-overlay"><div class="gallery-title">Festival Energy</div></div>
       </div>
-      <div class="gallery-item"><img src="img/pic6.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Music festival scene</div></div></div>
+      <div class="gallery-item"><img src="img/change7.jpg" alt="Music festival scene"><div class="gallery-overlay"><div class="gallery-title">Music festival scene</div>
+    </div>
+    </div>
     </div>
   </div>
 
@@ -83,12 +95,12 @@
     }, { threshold: 0.2 });
     items.forEach(item => observer.observe(item));
 
-    // Video click toggle: play/pause & mute/unmute (only one unmuted)
+    
     const videos = document.querySelectorAll('.gallery-item video');
     videos.forEach(video => {
       video.addEventListener('click', () => {
         const isMuted = video.muted;
-        // mute and pause all other videos
+      
         videos.forEach(v => {
           if (v !== video) {
             v.muted = true;
@@ -104,7 +116,7 @@
     });
 
 
-       const hamburger = document.querySelector('.hamburger');
+const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
 const closeBtn = document.querySelector('.close-btn');
 
