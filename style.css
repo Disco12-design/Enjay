@@ -493,7 +493,7 @@ body {
         /* Image side */
         .image-side {
             flex: 1;
-            background: url('img/change1.JPG') center 30% / cover no-repeat;
+            background: url('img/change1.jpg') center 30% / cover no-repeat;
             position: relative;
             opacity: 0;
             transform: translateX(-50px);
